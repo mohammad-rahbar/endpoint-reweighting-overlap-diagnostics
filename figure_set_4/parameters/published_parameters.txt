@@ -1,0 +1,41 @@
+figure_set_4/parameters/published_parameters.txt
+
+Figure set 4: Recursive endpoint validation with BAR, MBAR, and trajectory-reduced estimators
+
+Purpose:
+Comparison of recursive Bennett acceptance-ratio (BAR), multistate Bennett
+acceptance-ratio (MBAR), and reduced endpoint estimators along a coupling
+ladder.
+
+System parameters:
+beta = 1.0
+lambda0 = 4.0
+omega = 1.0
+mu = 1.0
+
+Protocol parameters:
+t_ramp = 10.0
+t_eq = 20.0
+dt = 1e-4
+local relaxation window = 10.0
+
+Numerical parameters:
+quadrature tolerance = 1e-8
+accuracy threshold = 0.1
+number of independent repetitions = 5
+sample sizes = 1000
+coupling ladder C_f = 0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5
+
+Metropolis sampling:
+burn-in steps = 3000
+thinning interval = 10
+base random seed = 1000000
+
+Data file:
+data/bar_mbar_recursive_endpoint_validation.npz
+
+Generation script:
+main/generate_validation_data.py
+
+Figure-reproduction script:
+plot/plot_validation_figures.py
